@@ -4,14 +4,17 @@
 
 One project, two apps. Built for the Give Miami Day Community Hackathon (The Miami Foundation).
 
-**Live:** [hackathon.micahberkley.com](https://hackathon.micahberkley.com)
+<p align="center"><a href="https://hackathon.micahberkley.com"><img src="docs/buttons/ai-hero.png" alt="Lifeguard. Every patron. Every donor. See it live at hackathon.micahberkley.com" width="100%"></a></p>
 
-| App | Tracks | Live | Code |
-| --- | --- | --- | --- |
-| **ChiggityCheck** | Patrons: who stopped showing up | [check.micahberkley.com](https://check.micahberkley.com) | [TheAIMogul/chiggitycheck](https://github.com/TheAIMogul/chiggitycheck) |
-| **Tidewatch** | Donors: who stopped giving | [tidewatch.micahberkley.com](https://tidewatch.micahberkley.com) | [TheAIMogul/tidewatch](https://github.com/TheAIMogul/tidewatch) |
-
-![Lifeguard](docs/landing.png)
+<p align="center">
+  <a href="https://check.micahberkley.com"><img src="docs/buttons/ai-chiggitycheck.png" alt="Open ChiggityCheck" width="49%"></a>
+  <a href="https://tidewatch.micahberkley.com"><img src="docs/buttons/ai-tidewatch.png" alt="Open Tidewatch" width="49%"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/TheAIMogul/chiggitycheck"><img src="docs/buttons/code-chiggitycheck.png" alt="View ChiggityCheck code" height="44"></a>
+  &nbsp;
+  <a href="https://github.com/TheAIMogul/tidewatch"><img src="docs/buttons/code-tidewatch.png" alt="View Tidewatch code" height="44"></a>
+</p>
 
 ## The problem
 
@@ -26,8 +29,6 @@ A kid misses three sessions in a row and nobody calls home, because the paper si
 - **Call:** two misses in a row puts the family on today's call list, with the message already written in Spanish, Haitian Creole or English.
 - **Prove:** the funder's quarterly report is always ready, and every number opens the exact sheet photo it came from.
 
-![ChiggityCheck](docs/chiggitycheck.png)
-
 ## Tidewatch (donors)
 
 **One record per donor. A call before the money stops.**
@@ -38,8 +39,6 @@ A kid misses three sessions in a row and nobody calls home, because the paper si
 - Each one gets a note drafted only from their real giving history, fact-checked by AI before staff see it.
 
 Sample import: 293 rows → 148 real people, 11 donors slipping, $7,080 at risk, in about 20 seconds. All sample data is fictional.
-
-![Tidewatch](docs/tidewatch.png)
 
 ## How it works
 

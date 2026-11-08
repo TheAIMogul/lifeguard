@@ -1,0 +1,69 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:transparent;-webkit-font-smoothing:antialiased;color:#0d1b2a}
+.stage{display:inline-block;padding:0}
+
+/* app card */
+.card{width:880px;border-radius:28px;overflow:hidden;background:#fff;border:1px solid rgba(13,27,42,.10)}
+.card .shot{height:380px;position:relative;overflow:hidden}
+.card .shot img{width:100%;height:100%;object-fit:cover;object-position:top left}
+.card .shot::after{content:"";position:absolute;inset:auto 0 0 0;height:90px;background:linear-gradient(180deg,rgba(255,255,255,0),#fff)}
+.card .body{display:flex;align-items:center;gap:22px;padding:6px 34px 34px}
+.ic{width:72px;height:72px;border-radius:20px;display:grid;place-items:center;flex:none}
+.ic svg{width:36px;height:36px}
+.pink .ic{background:linear-gradient(135deg,#ff7bb6,#ff3d8c)}
+.teal .ic{background:linear-gradient(135deg,#4fe0ea,#0fa3b4)}
+.amber .ic{background:linear-gradient(135deg,#ffc56b,#ff8a5b)}
+.card h3{font-size:34px;font-weight:800;letter-spacing:-.03em}
+.card p{font-size:19px;color:#5a6676;margin-top:4px}
+.cta{margin-left:auto;display:flex;align-items:center;gap:10px;height:60px;padding:0 28px;border-radius:999px;background:#0d1b2a;color:#fff;font-size:19px;font-weight:600;flex:none}
+.cta svg{width:18px;height:18px}
+
+/* code pill */
+.pill{display:inline-flex;align-items:center;gap:14px;height:64px;padding:0 28px 0 22px;border-radius:999px;background:#fff;border:1px solid rgba(13,27,42,.14);font-size:20px;font-weight:600;color:#0d1b2a}
+.pill svg.gh{width:28px;height:28px}
+.pill span{color:#6b7787;font-weight:500}
+.pill svg.ar{width:16px;height:16px;color:#6b7787}
+
+/* hero */
+.hero{width:1800px;height:640px;border-radius:32px;overflow:hidden;position:relative;color:#0d1b2a}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 72%}
+.hero .veil{position:absolute;inset:0;background:radial-gradient(60% 70% at 50% 42%,rgba(247,250,252,.9) 0%,rgba(247,250,252,.6) 45%,rgba(247,250,252,0) 80%),linear-gradient(180deg,rgba(247,250,252,.5),rgba(247,250,252,0) 60%)}
+.hero .wash{position:absolute;inset:0;mix-blend-mode:soft-light;background:radial-gradient(40% 50% at 15% 30%,#ff6fb1,transparent 70%),radial-gradient(40% 50% at 85% 25%,#47e0ea,transparent 70%)}
+.hero .in{position:relative;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.hero .eb{display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 22px;border-radius:999px;background:rgba(255,255,255,.65);font-size:17px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#3d4b5c}
+.hero .eb i{width:9px;height:9px;border-radius:50%;background:#ff4f9a}
+.hero h1{margin-top:26px;font-size:120px;line-height:1;font-weight:800;letter-spacing:-.05em}
+.hero h2{font-size:84px;line-height:1.05;font-weight:800;letter-spacing:-.045em;background:linear-gradient(90deg,#f0277f,#ff5a6e 45%,#ff7a45);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:6px}
+.hero .go{margin-top:30px;display:inline-flex;align-items:center;gap:12px;height:68px;padding:0 34px;border-radius:999px;background:#0d1b2a;color:#fff;font-size:22px;font-weight:600}
+.hero .go svg{width:20px;height:20px}
+</style></head>
+<body>
+<div class="stage" id="stage"></div>
+<script>
+const P = new URLSearchParams(location.search);
+const kind = P.get('kind');
+const arrow = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 11 11 5M6 5h5v5"/></svg>';
+const icons = {
+  pink: '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="m16 11 2 2 4-4"/></svg>',
+  teal: '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg>'
+};
+const gh = '<svg class="gh" viewBox="0 0 16 16" fill="#0d1b2a"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>';
+const s = document.getElementById('stage');
+if (kind === 'card') {
+  s.innerHTML = `<div class="card ${P.get('tone')}"><div class="shot"><img src="${P.get('img')}"></div>
+  <div class="body"><span class="ic">${icons[P.get('tone')]}</span><div><h3>${P.get('name')}</h3><p>${P.get('tag')}</p></div>
+  <span class="cta">Open app ${arrow}</span></div></div>`;
+} else if (kind === 'pill') {
+  s.innerHTML = `<span class="pill">${gh}View code <span>${P.get('repo')}</span><svg class="ar" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 11 11 5M6 5h5v5"/></svg></span>`;
+} else {
+  s.innerHTML = `<div class="hero"><img src="${P.get('img')}"><div class="wash"></div><div class="veil"></div><div class="in">
+  <span class="eb"><i></i>Give Miami Day Community Hackathon</span>
+  <h1>Lifeguard.</h1><h2>Every patron. Every donor.</h2>
+  <span class="go">See it live · hackathon.micahberkley.com ${arrow}</span></div></div>`;
+}
+</script>
+</body></html>
