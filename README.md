@@ -7,11 +7,11 @@ One project, two apps. Built for the Give Miami Day Community Hackathon (The Mia
 <p align="center"><a href="https://hackathon.micahberkley.com"><img src="docs/buttons/ai-hero.png" alt="Lifeguard. Every patron. Every donor. See it live at hackathon.micahberkley.com" width="100%"></a></p>
 
 <p align="center">
-  <a href="https://check.micahberkley.com"><img src="docs/buttons/ai-chiggitycheck.png" alt="Open ChiggityCheck" width="49%"></a>
+  <a href="https://attendclear.com"><img src="docs/buttons/ai-attendclear.png" alt="Open AttendClear" width="49%"></a>
   <a href="https://tidewatch.micahberkley.com"><img src="docs/buttons/ai-tidewatch.png" alt="Open Tidewatch" width="49%"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/TheAIMogul/chiggitycheck"><img src="docs/buttons/code-chiggitycheck.png" alt="View ChiggityCheck code" height="44"></a>
+  <a href="https://github.com/TheAIMogul/chiggitycheck"><img src="docs/buttons/code-chiggitycheck.png" alt="View AttendClear code" height="44"></a>
   &nbsp;
   <a href="https://github.com/TheAIMogul/tidewatch"><img src="docs/buttons/code-tidewatch.png" alt="View Tidewatch code" height="44"></a>
 </p>
@@ -20,7 +20,7 @@ One project, two apps. Built for the Give Miami Day Community Hackathon (The Mia
 
 A kid misses three sessions in a row and nobody calls home, because the paper sign-in sheets weren't typed in yet. A donor who gave every December skips a year and nobody notices, because they're in the database three times under three spellings. Small Miami nonprofits lose people this way every week. Not because they don't care. Because the data is on paper and spread across five spreadsheets.
 
-## ChiggityCheck (patrons)
+## AttendClear (patrons)
 
 **Snap the sign-in sheet. Everything else is done.**
 
@@ -55,6 +55,6 @@ Each app's README has the full architecture, setup and deploy steps.
 
 ## Built in one afternoon
 
-Started at 1:00 PM. ChiggityCheck, Tidewatch and a third app, [Gather](https://church.micahberkley.com) (live Spanish ↔ English captions for churches), were built at the same time and all live by 4:33 PM.
+Started at 1:00 PM. AttendClear (built as ChiggityCheck), Tidewatch and a third app, [Gather](https://church.micahberkley.com) (live Spanish ↔ English captions for churches), were built at the same time and all live by 4:33 PM.
 
 Built by [Micah Berkley](https://micahberkley.com).

@@ -21,12 +21,12 @@ JOBS = {
         "a large bold dark navy wordmark \"Lifeguard.\"; below it a bold line in a hot pink to coral gradient \"Every patron. Every donor.\"; "
         "below that a solid dark navy pill button with white text \"See it live →\". " + STYLE,
     ),
-    "ai-chiggitycheck": (
+    "ai-attendclear": (
         "1536x1024",
         "A large clickable app button card with rounded corners, like a polished App Store feature tile. "
-        "Top area: a floating, slightly tilted laptop-style screenshot of a clean attendance dashboard with soft lavender tones. "
+        "Top area: a floating, slightly tilted laptop-style screenshot of a clean attendance dashboard titled \"AttendClear\" in its sidebar, with soft lavender tones. "
         "Bottom area on a frosted white glass panel: a glossy hot pink rounded-square app icon with a white person-and-checkmark symbol, "
-        "next to bold text \"ChiggityCheck\" and smaller gray text \"Patrons · who stopped showing up\", "
+        "next to bold text \"AttendClear\" and smaller gray text \"Patrons · who stopped showing up\", "
         "and on the right a solid dark navy pill button with white text \"Open app →\". " + STYLE,
     ),
     "ai-tidewatch": (
@@ -35,6 +35,15 @@ JOBS = {
         "Top area: a floating, slightly tilted laptop-style screenshot of a clean donor dashboard with soft blue and white tones. "
         "Bottom area on a frosted white glass panel: a glossy teal rounded-square app icon with a white heart symbol, "
         "next to bold text \"Tidewatch\" and smaller gray text \"Donors · who stopped giving\", "
+        "and on the right a solid dark navy pill button with white text \"Open app →\". " + STYLE,
+    ),
+    "ai-gather": (
+        "1536x1024",
+        "A large clickable app button card with rounded corners, like a polished App Store feature tile. "
+        "Top area: a warm, softly lit modern church interior with a big screen above the stage showing two lines of live captions, "
+        "one in English and one in Spanish, rendered as soft blurred bars (no readable words). Warm peach and amber tones. "
+        "Bottom area on a frosted white glass panel: a glossy amber-to-coral rounded-square app icon with a white simple church symbol, "
+        "next to bold text \"Gather\" and smaller gray text \"Churches · live Spanish + English captions\", "
         "and on the right a solid dark navy pill button with white text \"Open app →\". " + STYLE,
     ),
 }
