@@ -11,7 +11,7 @@ One project, two apps. Built for the Give Miami Day Community Hackathon (The Mia
   <a href="https://tidewatch.micahberkley.com"><img src="docs/buttons/ai-tidewatch.png" alt="Open Tidewatch" width="49%"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/TheAIMogul/chiggitycheck"><img src="docs/buttons/code-chiggitycheck.png" alt="View AttendClear code" height="44"></a>
+  <a href="https://github.com/TheAIMogul/AttendClear"><img src="docs/buttons/code-attendclear.png" alt="View AttendClear code" height="44"></a>
   &nbsp;
   <a href="https://github.com/TheAIMogul/tidewatch"><img src="docs/buttons/code-tidewatch.png" alt="View Tidewatch code" height="44"></a>
 </p>

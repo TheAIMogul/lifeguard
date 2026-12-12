@@ -1,4 +1,5 @@
 .DS_Store
 readme-preview.html
-docs/chiggitycheck.png
+docs/attendclear.png
 docs/tidewatch.png
+node_modules

@@ -1,14 +1,14 @@
 // Renders the README image buttons to docs/buttons/*.png (transparent, 2x).
-const puppeteer = require('/Users/theaimogul/dev/hackathon - community/chiggitycheck/node_modules/puppeteer-core');
+const puppeteer = require('puppeteer-core');
 const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const page_ = 'file://' + path.join(__dirname, 'buttons.html');
 const img = (p) => 'file://' + path.join(ROOT, p);
 const jobs = [
   ['hero', { kind: 'hero', img: img('../hackathon-site/assets/miami-palms.jpg') }],
-  ['attendclear', { kind: 'card', tone: 'pink', name: 'AttendClear', tag: 'Patrons · who stopped showing up', img: img('docs/chiggitycheck.png') }],
+  ['attendclear', { kind: 'card', tone: 'pink', name: 'AttendClear', tag: 'Patrons · who stopped showing up', img: img('docs/attendclear.png') }],
   ['tidewatch', { kind: 'card', tone: 'teal', name: 'Tidewatch', tag: 'Donors · who stopped giving', img: img('docs/tidewatch.png') }],
-  ['code-chiggitycheck', { kind: 'pill', repo: 'chiggitycheck' }],
+  ['code-attendclear', { kind: 'pill', repo: 'AttendClear' }],
   ['code-tidewatch', { kind: 'pill', repo: 'tidewatch' }],
 ];
 (async () => {
